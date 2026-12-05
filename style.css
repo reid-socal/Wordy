@@ -222,3 +222,39 @@ color: #555;
   overflow: hidden;
   opacity: 0.85;
 }
+
+.definition {
+  max-width: 420px;
+  text-align: center;
+  color: #aaa;
+  font-style: italic;
+  margin-bottom: 20px;
+  min-height: 24px;
+}
+/* On-screen keyboard */
+.keyboard {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+.key-row {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+.key {
+  width: 36px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #5a5a7a;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 0.95rem;
+  transition: background 0.3s;
+}
+.key.correct { background: #538d4e; }
+.key.present { background: #b59f3b; }
+.key.absent  { background: #2a2a40; color: #777; }
